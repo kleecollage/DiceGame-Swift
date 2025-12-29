@@ -31,8 +31,8 @@ class ViewController: UIViewController {
         // print("Button got tapped.")
         // diceImageView2.image = UIImage(named: "DiceFour")
         // diceImageView1.image = UIImage(named: "DiceFour")
-        let randomNumber = Int.random(in: 0...5)
-        let randomNumber2 = Int.random(in: 0...5)
+        // let randomNumber = Int.random(in: 0...5)
+        // let randomNumber2 = Int.random(in: 0...5)
         let diceImagesArray: [UIImage?] = [
             UIImage(named: "DiceOne"),
             UIImage(named: "DiceTwo"),
@@ -46,11 +46,13 @@ class ViewController: UIViewController {
         print("leftDiceNumber at beginig = \(leftDiceNumber)")
         // diceImageView1.image = diceImages[leftDiceNumber]
         leftDiceNumber += 1
-        diceImageView1.image = diceImagesArray[randomNumber]
+        // diceImageView1.image = diceImagesArray[randomNumber]
+        diceImageView1.image = diceImagesArray.randomElement() as? UIImage
         print("leftDiceNumber at the end = \(leftDiceNumber)")
         
         // ==========   RIGHT DICE   ========== //
-        diceImageView2.image = diceImagesArray[randomNumber2]
+        // diceImageView2.image = diceImagesArray[randomNumber2]
+        diceImageView2.image = diceImagesArray.randomElement() as? UIImage
         rigthDiceNumber -= 1
         
         print("Random number:", Int.random(in: 1...10))
